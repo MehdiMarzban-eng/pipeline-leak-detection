@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pipeline leak detection · Signal lab</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="engine.js"></script><script defer src="lab.js"></script><script defer src="app.js"></script>
+</head><body><main>
+<header><span class="brand"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#086856"/><path fill="none" stroke="white" stroke-width="2" d="M5 18h6l3-9 5 16 3-9 2 2h5"/></svg> Signal lab</span><span>Pipeline leak detection</span></header>
+<nav><button id="simulation" aria-pressed="true">Simulate a leak</button><button id="experiment" aria-pressed="false">Lab results</button></nav>
+<section id="sim">
+<h1>Where is the leak?</h1>
+<p>Move the leak along a synthetic 1 km pipe. Watch how noise and sensor loss affect the estimate.</p>
+<div class="layout">
+<aside class="card">
+<h2>Scenario</h2>
+<label for="position">Leak position <output id="pos"></output></label>
+<input id="position" type="range" min="0" max="1000" step="5" value="635">
+<label for="drop">Pressure drop <output id="mag"></output></label>
+<input id="drop" type="range" min="0" max="12" step=".5" value="5">
+<label for="noise">Sensor noise <output id="amp"></output></label>
+<input id="noise" type="range" min="0" max="3" step=".1" value="0.6">
+<label for="offline">Offline sensor</label>
+<select id="offline"><option value="-1">All sensors active</option></select>
+<button id="control">Try without a leak</button><button id="reset">Reset scenario</button>
+</aside>
+<div class="card">
+<div class="stats" aria-live="polite"><div>Detector<strong id="status"></strong></div><div>Estimate<strong id="estimate"></strong></div><div>Position error<strong id="error"></strong></div></div>
+<div class="pipe" id="pipe"></div>
+<div class="key"><span>◆ Actual leak</span><span>▲ Estimate</span></div>
+<h2>Pressure over time</h2>
+<div id="legend"></div>
+<svg id="chart" role="img" aria-label="Synthetic pressure by sensor across 120 seconds"></svg>
+</div></div>
+<details><summary>How the estimate works</summary><p>Each sensor measures a delayed pressure drop that weakens with distance. A shared demand change also affects the pipe. A template detector compares the first and last 25 seconds and searches every 10 metres for the closest spatial pattern. Pressure and noise use illustrative units. Set the drop to zero to check for a false alarm.</p><p>This teaching simulation uses no lab recordings or trained neural network. It cannot assess a real pipeline.</p></details>
+</section>
+<section id="lab" hidden>
+<h1>What changes under stress?</h1><p>Compare four models on 40 paired pressure recordings from a water testbed. Each prediction comes from a model trained on the other three flow conditions.</p>
+<div class="card"><label for="condition">Test condition</label><select id="condition"></select>
+<div id="table"></div><p id="note"></p></div>
+<p>Balanced accuracy gives equal weight to leak detection and correct rejection of controls. One false alarm changes it by 6.25 percentage points. These are recorded predictions, with only eight controls per model.</p>
+<p>Data from <a href="https://doi.org/10.17632/tbrnp6vrnj.1">Aghashahi, Sela &amp; Banks (2022)</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Pressure traces were transformed for this study.</p>
+</section>
+<footer>Mehdi Marzban · <a href="https://hdl.handle.net/1880/124003">Related MSc thesis</a></footer>
+</main></body></html>

@@ -1,0 +1,25 @@
+condition,model,hits,misses,false_alarms,correct_controls,balanced_accuracy,mean_fold_auc
+Original,Threshold,25,7,4,4,0.6406,0.5938
+Original,Random forest,31,1,6,2,0.6094,0.7812
+Original,1D CNN,28,4,3,5,0.75,0.8281
+Original,LSTM,26,6,2,6,0.7812,0.7969
+20 dB,Threshold,30,2,7,1,0.5312,0.6719
+20 dB,Random forest,32,0,6,2,0.625,0.7891
+20 dB,1D CNN,24,8,5,3,0.5625,0.5625
+20 dB,LSTM,22,10,5,3,0.5312,0.4531
+5 dB,Threshold,32,0,7,1,0.5625,0.6562
+5 dB,Random forest,31,1,5,3,0.6719,0.7422
+5 dB,1D CNN,24,8,6,2,0.5,0.5
+5 dB,LSTM,24,8,6,2,0.5,0.3594
+P1 offline,Threshold,23,9,3,5,0.6719,0.625
+P1 offline,Random forest,28,4,7,1,0.5,0.6797
+P1 offline,1D CNN,25,7,3,5,0.7031,0.75
+P1 offline,LSTM,23,9,2,6,0.7344,0.7812
+P2 offline,Threshold,28,4,7,1,0.5,0.5781
+P2 offline,Random forest,26,6,5,3,0.5938,0.7188
+P2 offline,1D CNN,27,5,4,4,0.6719,0.7734
+P2 offline,LSTM,23,9,5,3,0.5469,0.5312
+10 s gap,Threshold,25,7,5,3,0.5781,0.625
+10 s gap,Random forest,20,12,2,6,0.6875,0.7578
+10 s gap,1D CNN,28,4,2,6,0.8125,0.8281
+10 s gap,LSTM,24,8,2,6,0.75,0.7812
