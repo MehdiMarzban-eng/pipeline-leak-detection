@@ -1,0 +1,5 @@
+model,hits,misses,false_alarms,correct_controls,balanced_accuracy,mean_fold_auc
+Threshold,25,7,4,4,0.6406,0.5938
+Random forest,31,1,6,2,0.6094,0.7812
+1D CNN,28,4,3,5,0.75,0.8281
+LSTM,26,6,2,6,0.7812,0.7969

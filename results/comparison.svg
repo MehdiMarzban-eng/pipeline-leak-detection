@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 410" role="img">
+<title>Leak detection results by held-out flow and sensor pair</title>
+<rect width="1080" height="410" rx="16" fill="#f5f8fb"/>
+<g font-family="Arial, sans-serif" fill="#182f47">
+<text x="28" y="42" font-size="26" font-weight="700">Which leaks did each detector catch?</text>
+<text x="28" y="70" font-size="17" font-weight="400">One square per paired recording. Each column group was excluded from training.</text>
+<text x="212" y="112" font-size="17" font-weight="700">0.18 L/s</text>
+<text x="180" y="138" font-size="14" font-weight="400">Branch</text>
+<text x="278" y="138" font-size="14" font-weight="400">Loop</text>
+<text x="397" y="112" font-size="17" font-weight="700">0.47 L/s</text>
+<text x="365" y="138" font-size="14" font-weight="400">Branch</text>
+<text x="463" y="138" font-size="14" font-weight="400">Loop</text>
+<text x="582" y="112" font-size="17" font-weight="700">No flow</text>
+<text x="550" y="138" font-size="14" font-weight="400">Branch</text>
+<text x="648" y="138" font-size="14" font-weight="400">Loop</text>
+<text x="767" y="112" font-size="17" font-weight="700">Transient</text>
+<text x="735" y="138" font-size="14" font-weight="400">Branch</text>
+<text x="833" y="138" font-size="14" font-weight="400">Loop</text>
+<text x="925" y="112" font-size="15" font-weight="700">Leaks</text>
+<text x="998" y="112" font-size="15" font-weight="700">False</text>
+<text x="925" y="138" font-size="14" font-weight="400">found</text>
+<text x="998" y="138" font-size="14" font-weight="400">alarms</text>
+<text x="28" y="178" font-size="17" font-weight="700">Threshold</text>
+<rect x="174" y="165" width="14" height="18" rx="3" fill="#bd3470"><title>BR_CC_0.18 LPS</title></rect>
+<rect x="190" y="165" width="14" height="18" rx="3" fill="#137873"><title>BR_GL_0.18 LPS</title></rect>
+<rect x="206" y="165" width="14" height="18" rx="3" fill="#bd3470"><title>BR_LC_0.18 LPS</title></rect>
+<rect x="222" y="165" width="14" height="18" rx="3" fill="#137873"><title>BR_OL_0.18 LPS</title></rect>
+<rect x="238" y="165" width="14" height="18" rx="3" fill="#c9d6e2"><title>BR_NL_0.18 LPS</title></rect>
+<rect x="260" y="165" width="14" height="18" rx="3" fill="#137873"><title>LO_CC_0.18 LPS</title></rect>
+<rect x="276" y="165" width="14" height="18" rx="3" fill="#137873"><title>LO_GL_0.18 LPS</title></rect>
+<rect x="292" y="165" width="14" height="18" rx="3" fill="#137873"><title>LO_LC_0.18 LPS</title></rect>
+<rect x="308" y="165" width="14" height="18" rx="3" fill="#137873"><title>LO_OL_0.18 LPS</title></rect>
+<rect x="324" y="165" width="14" height="18" rx="3" fill="#df7044"><title>LO_NL_0.18 LPS</title></rect>
+<rect x="359" y="165" width="14" height="18" rx="3" fill="#137873"><title>BR_CC_0.47 LPS</title></rect>
+<rect x="375" y="165" width="14" height="18" rx="3" fill="#137873"><title>BR_GL_0.47 LPS</title></rect>
+<rect x="391" y="165" width="14" height="18" rx="3" fill="#bd3470"><title>BR_LC_0.47 LPS</title></rect>
+<rect x="407" y="165" width="14" height="18" rx="3" fill="#137873"><title>BR_OL_0.47 LPS</title></rect>
+<rect x="423" y="165" width="14" height="18" rx="3" fill="#df7044"><title>BR_NL_0.47 LPS</title></rect>
+<rect x="445" y="165" width="14" height="18" rx="3" fill="#137873"><title>LO_CC_0.47 LPS</title></rect>
+<rect x="461" y="165" width="14" height="18" rx="3" fill="#137873"><title>LO_GL_0.47 LPS</title></rect>
+<rect x="477" y="165" width="14" height="18" rx="3" fill="#137873"><title>LO_LC_0.47 LPS</title></rect>
+<rect x="493" y="165" width="14" height="18" rx="3" fill="#137873"><title>LO_OL_0.47 LPS</title></rect>
+<rect x="509" y="165" width="14" height="18" rx="3" fill="#df7044"><title>LO_NL_0.47 LPS</title></rect>
+<rect x="544" y="165" width="14" height="18" rx="3" fill="#137873"><title>BR_CC_ND</title></rect>
+<rect x="560" y="165" width="14" height="18" rx="3" fill="#137873"><title>BR_GL_ND</title></rect>
+<rect x="576" y="165" width="14" height="18" rx="3" fill="#137873"><title>BR_LC_ND</title></rect>
+<rect x="592" y="165" width="14" height="18" rx="3" fill="#137873"><title>BR_OL_ND</title></rect>
+<rect x="608" y="165" width="14" height="18" rx="3" fill="#c9d6e2"><title>BR_NL_ND</title></rect>
+<rect x="630" y="165" width="14" height="18" rx="3" fill="#bd3470"><title>LO_CC_ND</title></rect>
+<rect x="646" y="165" width="14" height="18" rx="3" fill="#bd3470"><title>LO_GL_ND</title></rect>
+<rect x="662" y="165" width="14" height="18" rx="3" fill="#bd3470"><title>LO_LC_ND</title></rect>
+<rect x="678" y="165" width="14" height="18" rx="3" fill="#137873"><title>LO_OL_ND</title></rect>
+<rect x="694" y="165" width="14" height="18" rx="3" fill="#c9d6e2"><title>LO_NL_ND</title></rect>
+<rect x="729" y="165" width="14" height="18" rx="3" fill="#bd3470"><title>BR_CC_Transient</title></rect>
+<rect x="745" y="165" width="14" height="18" rx="3" fill="#137873"><title>BR_GL_Transient</title></rect>
+<rect x="761" y="165" width="14" height="18" rx="3" fill="#137873"><title>BR_LC_Transient</title></rect>
+<rect x="777" y="165" width="14" height="18" rx="3" fill="#137873"><title>BR_OL_Transient</title></rect>
+<rect x="793" y="165" width="14" height="18" rx="3" fill="#c9d6e2"><title>BR_NL_Transient</title></rect>
+<rect x="815" y="165" width="14" height="18" rx="3" fill="#137873"><title>LO_CC_Transient</title></rect>
+<rect x="831" y="165" width="14" height="18" rx="3" fill="#137873"><title>LO_GL_Transient</title></rect>
+<rect x="847" y="165" width="14" height="18" rx="3" fill="#137873"><title>LO_LC_Transient</title></rect>
+<rect x="863" y="165" width="14" height="18" rx="3" fill="#137873"><title>LO_OL_Transient</title></rect>
+<rect x="879" y="165" width="14" height="18" rx="3" fill="#df7044"><title>LO_NL_Transient</title></rect>
+<text x="925" y="178" font-size="16" font-weight="400">25/32</text>
+<text x="998" y="178" font-size="16" font-weight="400">4/8</text>
+<text x="28" y="216" font-size="17" font-weight="700">Random forest</text>
+<rect x="174" y="203" width="14" height="18" rx="3" fill="#137873"><title>BR_CC_0.18 LPS</title></rect>
+<rect x="190" y="203" width="14" height="18" rx="3" fill="#137873"><title>BR_GL_0.18 LPS</title></rect>
+<rect x="206" y="203" width="14" height="18" rx="3" fill="#137873"><title>BR_LC_0.18 LPS</title></rect>
+<rect x="222" y="203" width="14" height="18" rx="3" fill="#137873"><title>BR_OL_0.18 LPS</title></rect>
+<rect x="238" y="203" width="14" height="18" rx="3" fill="#df7044"><title>BR_NL_0.18 LPS</title></rect>
+<rect x="260" y="203" width="14" height="18" rx="3" fill="#137873"><title>LO_CC_0.18 LPS</title></rect>
+<rect x="276" y="203" width="14" height="18" rx="3" fill="#137873"><title>LO_GL_0.18 LPS</title></rect>
+<rect x="292" y="203" width="14" height="18" rx="3" fill="#137873"><title>LO_LC_0.18 LPS</title></rect>
+<rect x="308" y="203" width="14" height="18" rx="3" fill="#137873"><title>LO_OL_0.18 LPS</title></rect>
+<rect x="324" y="203" width="14" height="18" rx="3" fill="#df7044"><title>LO_NL_0.18 LPS</title></rect>
+<rect x="359" y="203" width="14" height="18" rx="3" fill="#137873"><title>BR_CC_0.47 LPS</title></rect>
+<rect x="375" y="203" width="14" height="18" rx="3" fill="#137873"><title>BR_GL_0.47 LPS</title></rect>
+<rect x="391" y="203" width="14" height="18" rx="3" fill="#137873"><title>BR_LC_0.47 LPS</title></rect>
+<rect x="407" y="203" width="14" height="18" rx="3" fill="#137873"><title>BR_OL_0.47 LPS</title></rect>
+<rect x="423" y="203" width="14" height="18" rx="3" fill="#df7044"><title>BR_NL_0.47 LPS</title></rect>
+<rect x="445" y="203" width="14" height="18" rx="3" fill="#137873"><title>LO_CC_0.47 LPS</title></rect>
+<rect x="461" y="203" width="14" height="18" rx="3" fill="#137873"><title>LO_GL_0.47 LPS</title></rect>
+<rect x="477" y="203" width="14" height="18" rx="3" fill="#137873"><title>LO_LC_0.47 LPS</title></rect>
+<rect x="493" y="203" width="14" height="18" rx="3" fill="#137873"><title>LO_OL_0.47 LPS</title></rect>
+<rect x="509" y="203" width="14" height="18" rx="3" fill="#df7044"><title>LO_NL_0.47 LPS</title></rect>
+<rect x="544" y="203" width="14" height="18" rx="3" fill="#137873"><title>BR_CC_ND</title></rect>
+<rect x="560" y="203" width="14" height="18" rx="3" fill="#137873"><title>BR_GL_ND</title></rect>
+<rect x="576" y="203" width="14" height="18" rx="3" fill="#137873"><title>BR_LC_ND</title></rect>
+<rect x="592" y="203" width="14" height="18" rx="3" fill="#137873"><title>BR_OL_ND</title></rect>
+<rect x="608" y="203" width="14" height="18" rx="3" fill="#c9d6e2"><title>BR_NL_ND</title></rect>
+<rect x="630" y="203" width="14" height="18" rx="3" fill="#137873"><title>LO_CC_ND</title></rect>
+<rect x="646" y="203" width="14" height="18" rx="3" fill="#137873"><title>LO_GL_ND</title></rect>
+<rect x="662" y="203" width="14" height="18" rx="3" fill="#137873"><title>LO_LC_ND</title></rect>
+<rect x="678" y="203" width="14" height="18" rx="3" fill="#137873"><title>LO_OL_ND</title></rect>
+<rect x="694" y="203" width="14" height="18" rx="3" fill="#df7044"><title>LO_NL_ND</title></rect>
+<rect x="729" y="203" width="14" height="18" rx="3" fill="#137873"><title>BR_CC_Transient</title></rect>
+<rect x="745" y="203" width="14" height="18" rx="3" fill="#137873"><title>BR_GL_Transient</title></rect>
+<rect x="761" y="203" width="14" height="18" rx="3" fill="#137873"><title>BR_LC_Transient</title></rect>
+<rect x="777" y="203" width="14" height="18" rx="3" fill="#137873"><title>BR_OL_Transient</title></rect>
+<rect x="793" y="203" width="14" height="18" rx="3" fill="#df7044"><title>BR_NL_Transient</title></rect>
+<rect x="815" y="203" width="14" height="18" rx="3" fill="#bd3470"><title>LO_CC_Transient</title></rect>
+<rect x="831" y="203" width="14" height="18" rx="3" fill="#137873"><title>LO_GL_Transient</title></rect>
+<rect x="847" y="203" width="14" height="18" rx="3" fill="#137873"><title>LO_LC_Transient</title></rect>
+<rect x="863" y="203" width="14" height="18" rx="3" fill="#137873"><title>LO_OL_Transient</title></rect>
+<rect x="879" y="203" width="14" height="18" rx="3" fill="#c9d6e2"><title>LO_NL_Transient</title></rect>
+<text x="925" y="216" font-size="16" font-weight="400">31/32</text>
+<text x="998" y="216" font-size="16" font-weight="400">6/8</text>
+<text x="28" y="254" font-size="17" font-weight="700">1D CNN</text>
+<rect x="174" y="241" width="14" height="18" rx="3" fill="#bd3470"><title>BR_CC_0.18 LPS</title></rect>
+<rect x="190" y="241" width="14" height="18" rx="3" fill="#137873"><title>BR_GL_0.18 LPS</title></rect>
+<rect x="206" y="241" width="14" height="18" rx="3" fill="#bd3470"><title>BR_LC_0.18 LPS</title></rect>
+<rect x="222" y="241" width="14" height="18" rx="3" fill="#137873"><title>BR_OL_0.18 LPS</title></rect>
+<rect x="238" y="241" width="14" height="18" rx="3" fill="#c9d6e2"><title>BR_NL_0.18 LPS</title></rect>
+<rect x="260" y="241" width="14" height="18" rx="3" fill="#137873"><title>LO_CC_0.18 LPS</title></rect>
+<rect x="276" y="241" width="14" height="18" rx="3" fill="#137873"><title>LO_GL_0.18 LPS</title></rect>
+<rect x="292" y="241" width="14" height="18" rx="3" fill="#137873"><title>LO_LC_0.18 LPS</title></rect>
+<rect x="308" y="241" width="14" height="18" rx="3" fill="#137873"><title>LO_OL_0.18 LPS</title></rect>
+<rect x="324" y="241" width="14" height="18" rx="3" fill="#df7044"><title>LO_NL_0.18 LPS</title></rect>
+<rect x="359" y="241" width="14" height="18" rx="3" fill="#137873"><title>BR_CC_0.47 LPS</title></rect>
+<rect x="375" y="241" width="14" height="18" rx="3" fill="#137873"><title>BR_GL_0.47 LPS</title></rect>
+<rect x="391" y="241" width="14" height="18" rx="3" fill="#137873"><title>BR_LC_0.47 LPS</title></rect>
+<rect x="407" y="241" width="14" height="18" rx="3" fill="#137873"><title>BR_OL_0.47 LPS</title></rect>
+<rect x="423" y="241" width="14" height="18" rx="3" fill="#df7044"><title>BR_NL_0.47 LPS</title></rect>
+<rect x="445" y="241" width="14" height="18" rx="3" fill="#137873"><title>LO_CC_0.47 LPS</title></rect>
+<rect x="461" y="241" width="14" height="18" rx="3" fill="#bd3470"><title>LO_GL_0.47 LPS</title></rect>
+<rect x="477" y="241" width="14" height="18" rx="3" fill="#bd3470"><title>LO_LC_0.47 LPS</title></rect>
+<rect x="493" y="241" width="14" height="18" rx="3" fill="#137873"><title>LO_OL_0.47 LPS</title></rect>
+<rect x="509" y="241" width="14" height="18" rx="3" fill="#c9d6e2"><title>LO_NL_0.47 LPS</title></rect>
+<rect x="544" y="241" width="14" height="18" rx="3" fill="#137873"><title>BR_CC_ND</title></rect>
+<rect x="560" y="241" width="14" height="18" rx="3" fill="#137873"><title>BR_GL_ND</title></rect>
+<rect x="576" y="241" width="14" height="18" rx="3" fill="#137873"><title>BR_LC_ND</title></rect>
+<rect x="592" y="241" width="14" height="18" rx="3" fill="#137873"><title>BR_OL_ND</title></rect>
+<rect x="608" y="241" width="14" height="18" rx="3" fill="#c9d6e2"><title>BR_NL_ND</title></rect>
+<rect x="630" y="241" width="14" height="18" rx="3" fill="#137873"><title>LO_CC_ND</title></rect>
+<rect x="646" y="241" width="14" height="18" rx="3" fill="#137873"><title>LO_GL_ND</title></rect>
+<rect x="662" y="241" width="14" height="18" rx="3" fill="#137873"><title>LO_LC_ND</title></rect>
+<rect x="678" y="241" width="14" height="18" rx="3" fill="#137873"><title>LO_OL_ND</title></rect>
+<rect x="694" y="241" width="14" height="18" rx="3" fill="#c9d6e2"><title>LO_NL_ND</title></rect>
+<rect x="729" y="241" width="14" height="18" rx="3" fill="#137873"><title>BR_CC_Transient</title></rect>
+<rect x="745" y="241" width="14" height="18" rx="3" fill="#137873"><title>BR_GL_Transient</title></rect>
+<rect x="761" y="241" width="14" height="18" rx="3" fill="#137873"><title>BR_LC_Transient</title></rect>
+<rect x="777" y="241" width="14" height="18" rx="3" fill="#137873"><title>BR_OL_Transient</title></rect>
+<rect x="793" y="241" width="14" height="18" rx="3" fill="#df7044"><title>BR_NL_Transient</title></rect>
+<rect x="815" y="241" width="14" height="18" rx="3" fill="#137873"><title>LO_CC_Transient</title></rect>
+<rect x="831" y="241" width="14" height="18" rx="3" fill="#137873"><title>LO_GL_Transient</title></rect>
+<rect x="847" y="241" width="14" height="18" rx="3" fill="#137873"><title>LO_LC_Transient</title></rect>
+<rect x="863" y="241" width="14" height="18" rx="3" fill="#137873"><title>LO_OL_Transient</title></rect>
+<rect x="879" y="241" width="14" height="18" rx="3" fill="#c9d6e2"><title>LO_NL_Transient</title></rect>
+<text x="925" y="254" font-size="16" font-weight="400">28/32</text>
+<text x="998" y="254" font-size="16" font-weight="400">3/8</text>
+<text x="28" y="292" font-size="17" font-weight="700">LSTM</text>
+<rect x="174" y="279" width="14" height="18" rx="3" fill="#bd3470"><title>BR_CC_0.18 LPS</title></rect>
+<rect x="190" y="279" width="14" height="18" rx="3" fill="#bd3470"><title>BR_GL_0.18 LPS</title></rect>
+<rect x="206" y="279" width="14" height="18" rx="3" fill="#bd3470"><title>BR_LC_0.18 LPS</title></rect>
+<rect x="222" y="279" width="14" height="18" rx="3" fill="#137873"><title>BR_OL_0.18 LPS</title></rect>
+<rect x="238" y="279" width="14" height="18" rx="3" fill="#c9d6e2"><title>BR_NL_0.18 LPS</title></rect>
+<rect x="260" y="279" width="14" height="18" rx="3" fill="#137873"><title>LO_CC_0.18 LPS</title></rect>
+<rect x="276" y="279" width="14" height="18" rx="3" fill="#137873"><title>LO_GL_0.18 LPS</title></rect>
+<rect x="292" y="279" width="14" height="18" rx="3" fill="#137873"><title>LO_LC_0.18 LPS</title></rect>
+<rect x="308" y="279" width="14" height="18" rx="3" fill="#137873"><title>LO_OL_0.18 LPS</title></rect>
+<rect x="324" y="279" width="14" height="18" rx="3" fill="#df7044"><title>LO_NL_0.18 LPS</title></rect>
+<rect x="359" y="279" width="14" height="18" rx="3" fill="#137873"><title>BR_CC_0.47 LPS</title></rect>
+<rect x="375" y="279" width="14" height="18" rx="3" fill="#bd3470"><title>BR_GL_0.47 LPS</title></rect>
+<rect x="391" y="279" width="14" height="18" rx="3" fill="#137873"><title>BR_LC_0.47 LPS</title></rect>
+<rect x="407" y="279" width="14" height="18" rx="3" fill="#137873"><title>BR_OL_0.47 LPS</title></rect>
+<rect x="423" y="279" width="14" height="18" rx="3" fill="#c9d6e2"><title>BR_NL_0.47 LPS</title></rect>
+<rect x="445" y="279" width="14" height="18" rx="3" fill="#137873"><title>LO_CC_0.47 LPS</title></rect>
+<rect x="461" y="279" width="14" height="18" rx="3" fill="#bd3470"><title>LO_GL_0.47 LPS</title></rect>
+<rect x="477" y="279" width="14" height="18" rx="3" fill="#bd3470"><title>LO_LC_0.47 LPS</title></rect>
+<rect x="493" y="279" width="14" height="18" rx="3" fill="#137873"><title>LO_OL_0.47 LPS</title></rect>
+<rect x="509" y="279" width="14" height="18" rx="3" fill="#c9d6e2"><title>LO_NL_0.47 LPS</title></rect>
+<rect x="544" y="279" width="14" height="18" rx="3" fill="#137873"><title>BR_CC_ND</title></rect>
+<rect x="560" y="279" width="14" height="18" rx="3" fill="#137873"><title>BR_GL_ND</title></rect>
+<rect x="576" y="279" width="14" height="18" rx="3" fill="#137873"><title>BR_LC_ND</title></rect>
+<rect x="592" y="279" width="14" height="18" rx="3" fill="#137873"><title>BR_OL_ND</title></rect>
+<rect x="608" y="279" width="14" height="18" rx="3" fill="#c9d6e2"><title>BR_NL_ND</title></rect>
+<rect x="630" y="279" width="14" height="18" rx="3" fill="#137873"><title>LO_CC_ND</title></rect>
+<rect x="646" y="279" width="14" height="18" rx="3" fill="#137873"><title>LO_GL_ND</title></rect>
+<rect x="662" y="279" width="14" height="18" rx="3" fill="#137873"><title>LO_LC_ND</title></rect>
+<rect x="678" y="279" width="14" height="18" rx="3" fill="#137873"><title>LO_OL_ND</title></rect>
+<rect x="694" y="279" width="14" height="18" rx="3" fill="#c9d6e2"><title>LO_NL_ND</title></rect>
+<rect x="729" y="279" width="14" height="18" rx="3" fill="#137873"><title>BR_CC_Transient</title></rect>
+<rect x="745" y="279" width="14" height="18" rx="3" fill="#137873"><title>BR_GL_Transient</title></rect>
+<rect x="761" y="279" width="14" height="18" rx="3" fill="#137873"><title>BR_LC_Transient</title></rect>
+<rect x="777" y="279" width="14" height="18" rx="3" fill="#137873"><title>BR_OL_Transient</title></rect>
+<rect x="793" y="279" width="14" height="18" rx="3" fill="#df7044"><title>BR_NL_Transient</title></rect>
+<rect x="815" y="279" width="14" height="18" rx="3" fill="#137873"><title>LO_CC_Transient</title></rect>
+<rect x="831" y="279" width="14" height="18" rx="3" fill="#137873"><title>LO_GL_Transient</title></rect>
+<rect x="847" y="279" width="14" height="18" rx="3" fill="#137873"><title>LO_LC_Transient</title></rect>
+<rect x="863" y="279" width="14" height="18" rx="3" fill="#137873"><title>LO_OL_Transient</title></rect>
+<rect x="879" y="279" width="14" height="18" rx="3" fill="#c9d6e2"><title>LO_NL_Transient</title></rect>
+<text x="925" y="292" font-size="16" font-weight="400">26/32</text>
+<text x="998" y="292" font-size="16" font-weight="400">2/8</text>
+<rect x="28" y="328" width="16" height="16" rx="3" fill="#137873"/>
+<text x="52" y="342" font-size="16" font-weight="400">Detected leak</text>
+<rect x="217" y="328" width="16" height="16" rx="3" fill="#bd3470"/>
+<text x="241" y="342" font-size="16" font-weight="400">Missed leak</text>
+<rect x="401" y="328" width="16" height="16" rx="3" fill="#df7044"/>
+<text x="425" y="342" font-size="16" font-weight="400">False alarm</text>
+<rect x="574" y="328" width="16" height="16" rx="3" fill="#c9d6e2"/>
+<text x="598" y="342" font-size="16" font-weight="400">Correct control</text>
+<text x="28" y="381" font-size="16" font-weight="400">In each set of five, read left to right: circumferential crack, gasket, longitudinal crack, orifice, no leak.</text>
+</g></svg>
